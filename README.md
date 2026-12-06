@@ -1,20 +1,53 @@
+# Logan Velier
+
 <h1 align="center">Logan Velier</h1>
-<h3 align="center">Software Engineer &nbsp;·&nbsp; Backend, DevOps & Security &nbsp;·&nbsp; Wisconsin</h3>
+<h3 align="center">Security Engineer · Vulnerability Management · Cybersecurity · Wisconsin</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/logan-velier"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:loganv308@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://velier.dev"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=" alt="Portfolio"/></a>
+  <a href="https://velier.dev"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 ---
 
 ### 👋 About
 
-- 🏢 Software Engineer at **Acuity Insurance**, building document composition systems — **OpenText Exstream**, XML pipelines, and **GitLab CI/CD** automation
-- 🏠 Run **AntonLabs**, a self-hosted homelab where most of my side projects live (Proxmox, Docker, Nginx, Tailscale, VLAN-segmented UniFi network)
-- 🛡️ Moving toward **cybersecurity** — starting an M.S. in Cybersecurity & Information Assurance at WGU, and practicing in the lab with Wazuh, Sysmon, and an Active Directory attack/defense environment
-- 🧱 I like building things end-to-end: data ingestion → database → API → UI → container → deployed
+- 🛡️ **Security Engineer – Vulnerability Management**, focused on cybersecurity and applying engineering principles to identify, assess, and address security weaknesses.
+- 💻 Previously spent approximately three years as a Software Engineer developing document composition systems using **Java, Python, SQL**, alongside CI/CD and infrastructure automation.
+- 🏠 Run **AntonLabs**, a self-hosted homelab for hands-on security research, infrastructure engineering, and offensive/defensive security experimentation.
+- 🔍 Explore vulnerability research, penetration testing, Active Directory security, detection engineering, and network security through dedicated lab environments.
+- 🎓 B.S. in Computer Science and A.S. in IT Networking.
+- 🧱 Passionate about building, automating, securing, and understanding systems end-to-end.
+
+---
+
+### 🛡️ Security & Homelab Projects
+
+My primary security environment is **AntonLabs**, a self-hosted infrastructure lab where I experiment with attack techniques, defensive controls, vulnerability research, and security monitoring.
+
+| Area | Projects & Technologies |
+|---|---|
+| Vulnerability Research | VulnRange – Dockerized lab of intentionally vulnerable web applications |
+| Penetration Testing | Kali Linux, vulnerability discovery, web application testing |
+| Active Directory Security | Kerberoasting, attack-path exploration, GPO hardening, PowerShell automation |
+| Detection & Monitoring | Wazuh, Sysmon, ELK Stack, endpoint monitoring and log analysis |
+| Network Security | UniFi VLAN segmentation, DMZ isolation, firewall rules |
+| Infrastructure Security | Proxmox, Docker, Linux, reverse proxies, access controls |
+| Remote Access & DNS | Tailscale, Pi-hole, internal DNS, private service access |
+
+```text
+AntonLabs
+├── Proxmox ─────────── Virtualization, LXC / VMs
+├── UniFi ───────────── VLAN segmentation, firewalling, DMZ
+├── VulnRange ───────── Dockerized vulnerable web applications
+├── Kali Linux ──────── Penetration testing and vulnerability research
+├── Active Directory ─ Kerberoasting, GPO hardening, security testing
+├── Wazuh + Sysmon ──── Endpoint monitoring and SIEM
+├── ELK Stack ───────── Log aggregation and analysis
+├── Nginx ───────────── Reverse proxy and service exposure
+└── Tailscale + Pi-hole  Remote access and internal DNS
+```
 
 ---
 
@@ -22,32 +55,28 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[LogStream](https://github.com/Loganv308/Forge-modules)** | Self-hosted log aggregation platform with live streaming and drop-in client libraries for Python (async), TypeScript, and Java (Maven) | React · TypeScript · Express · PostgreSQL · WebSockets |
-| **MediaFlow** | Media transcoding pipeline that scans a NAS, re-encodes video with NVENC GPU acceleration, and shows live job progress | Java · Spring Boot · FFmpeg · PostgreSQL · React |
-| **ChatPipeline** | Fault-tolerant Twitch chat ingestion — collector buffers to SQLite (WAL) so ingestion survives database outages, sync process drains to Postgres | Python · asyncio · SQLite · PostgreSQL · Docker |
-| **AntonLabs Wiki** | Wiki that renders Obsidian-flavored markdown, with vault import, drag-and-drop ordering, and attachments; shipped as a single container | React · Vite · Express · PostgreSQL · GitHub Actions |
-| **TwitchAnalyticsBot** | Chat analytics dashboard backed by a tuned PostgreSQL instance (materialized views, pool caps, config tuning) | Python · TypeScript · Express · PostgreSQL |
-| **[PgPort](https://github.com/Loganv308/PgPort)** | Browser-based SQL console for PostgreSQL with a read-only safety model, server-side paging, a schema browser, and streaming CSV/JSON/XML exports | C# · ASP.NET Core 8 · Npgsql · Docker |
+| **[LogStream](https://github.com/Loganv308/Forge-modules)** | Self-hosted log aggregation platform with live streaming and drop-in client libraries for Python, TypeScript, and Java | React · TypeScript · Express · PostgreSQL · WebSockets |
+| **MediaFlow** | Media transcoding pipeline that scans a NAS, re-encodes video with NVENC GPU acceleration, and displays live job progress | Java · Spring Boot · FFmpeg · PostgreSQL · React |
+| **ChatPipeline** | Fault-tolerant Twitch chat ingestion with SQLite buffering and PostgreSQL synchronization | Python · asyncio · SQLite · PostgreSQL · Docker |
+| **AntonLabs Wiki** | Self-hosted wiki supporting Obsidian-flavored Markdown, vault imports, attachments, and drag-and-drop organization | React · Vite · Express · PostgreSQL · GitHub Actions |
+| **TwitchAnalyticsBot** | Chat analytics dashboard backed by an optimized PostgreSQL database | Python · TypeScript · Express · PostgreSQL |
+| **[PgPort](https://github.com/Loganv308/PgPort)** | Browser-based PostgreSQL console with read-only safety controls, schema browsing, and streaming exports | C# · ASP.NET Core 8 · Npgsql · Docker |
 
 ---
 
-### 🛡️ Homelab & Security
+### 🛠️ Technical Skills
 
-```text
-AntonLabs
-├── Proxmox ─────────── LXC / VMs for services and databases
-├── UniFi ───────────── VLAN segmentation, DMZ zone
-├── Nginx ───────────── reverse proxy for self-hosted apps
-├── Tailscale + PiHole ─ remote access & DNS
-├── Wazuh + Sysmon ──── endpoint monitoring / SIEM
-└── AD Lab ──────────── tiered admin model, GPO hardening, Kerberoasting practice
-```
+**Cybersecurity & Security Operations**
 
----
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat&logo=wazuh&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=windows&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=flat&logo=windows&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
+![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat&logo=pihole&logoColor=white)
 
-### 🛠 Tech Stack
+**Languages & Scripting**
 
-**Languages**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -57,7 +86,8 @@ AntonLabs
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
-**Backend & Frontend**
+**Backend & Frontend Development**
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
@@ -66,14 +96,16 @@ AntonLabs
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 
-**Data**
+**Databases & Data Engineering**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![XML](https://img.shields.io/badge/XML_Pipelines-005A9C?style=flat&logo=xml&logoColor=white)
 
-**DevOps & Infra**
+**DevOps, Infrastructure & Automation**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
@@ -82,12 +114,6 @@ AntonLabs
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-
-**Security**
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat&logo=wazuh&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=windows&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
-![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat&logo=pihole&logoColor=white)
 
 ---
 
