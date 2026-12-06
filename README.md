@@ -1,5 +1,3 @@
-# Logan Velier
-
 <h1 align="center">Logan Velier</h1>
 <h3 align="center">Security Engineer · Vulnerability Management · Cybersecurity · Wisconsin</h3>
 
